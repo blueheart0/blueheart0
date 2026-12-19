@@ -1,52 +1,118 @@
-![header](https://capsule-render.vercel.app/api?type=Slice&color=0094F5&height=300&section=header&text=SeungHyun%20Kim&fontSize=80&fontAlign=60&rotate=20&fontAlignY=35)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img src="./assets/banner-light.svg" alt="Frontend Engineer" width="100%">
+</picture>
 
-### 👋 &nbsp;Profile 👋
-#### 🔭 &nbsp;Frontend Developer 8+ &nbsp; 
-<a href="https://www.linkedin.com/in/blueheart/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/></a>
-- Currently Working On Vatech in R.O.K.  🇰🇷 
-- Currently Learning that Making Locale Aware Product.  🏴‍☠️ 
-- I am developing using React. 🔥
+<p align="center">
+  <a href="https://www.linkedin.com/in/blueheart/"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=flat-square" alt="LinkedIn"/></a>
+  <a href="https://github.com/blueheart0/elastic-timetable"><img src="https://img.shields.io/badge/elastic--timetable-0f172a?style=flat-square&logo=github&logoColor=white" alt="elastic-timetable"/></a>
+  <a href="https://www.npmjs.com/package/@blueheart0/elastic-timetable-react"><img src="https://img.shields.io/badge/npm-0f172a?style=flat-square&logo=npm&logoColor=white" alt="npm"/></a>
+</p>
 
-### Skills & Languages 🤔 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) &nbsp; 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) &nbsp;
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) &nbsp;
- ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black) &nbsp;
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) &nbsp; 
-<img src="https://img.shields.io/badge/JSS-000000?style=for-the-badge&logo=JSS&logoColor=#F7DF1E"/> &nbsp;
-<img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=CSS3&logoColor=#1572B6"/> &nbsp;
-![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) &nbsp;
-![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white) &nbsp;
-![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white)  &nbsp;
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) &nbsp; 
-![Material UI](https://img.shields.io/badge/materialui-%230081CB.svg?style=for-the-badge&logo=material-ui&logoColor=white) &nbsp;
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) &nbsp; 
-![Apollo-GraphQL](https://img.shields.io/badge/-ApolloGraphQL-311C87?style=for-the-badge&logo=apollo-graphql) &nbsp;
-![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) &nbsp;
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) &nbsp;
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) &nbsp;
-![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) &nbsp;
+웹 프론트엔드를 만듭니다. 고객이 쓰는 서비스, 운영자가 쓰는 백오피스, 앱 안의 웹뷰, AI 채팅 화면까지 만들어 봤습니다. 시작은 CCTV 펌웨어였고, 그 뒤로 네트워크 콘솔, 메신저, 블록체인, 치과 SaaS, 생성형 AI 서비스를 거쳐 왔습니다.
 
-### Tools
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) &nbsp;
-![WebStorm](https://img.shields.io/badge/webstorm-143?style=for-the-badge&logo=webstorm&logoColor=white&color=black) &nbsp;
-![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) &nbsp;
-![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) &nbsp;
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white) &nbsp;
-![Babel](https://img.shields.io/badge/Babel-F9DC3e?style=for-the-badge&logo=babel&logoColor=black) &nbsp;
+I'm a frontend engineer who has built the web for very different purposes: customer-facing services, back-office tools, in-app webviews and AI chat interfaces. I started in embedded firmware and moved through network consoles, realtime communication, blockchain, global SaaS and generative AI.
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Blueheart0&show_icons=true&theme=radical)
-<!--
-**blueheart0/blueheart0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Experience
 
-Here are some ideas to get you started:
+<table>
+<tr>
+<td width="72" align="center" valign="top"><img src="./assets/logos/hmg.png" width="56" height="56" alt="Hyundai Motor Group"/></td>
+<td valign="top">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Hyundai Motor Group** &nbsp;·&nbsp; 재직 중 / Current
+
+</td>
+</tr>
+<tr>
+<td width="72" align="center" valign="top"><img src="./assets/logos/kakao.png" width="56" height="56" alt="Kakao"/></td>
+<td valign="top">
+
+**Kakao** &nbsp;·&nbsp; <img src="./assets/logos/kanana-mark.png" width="16" height="16" alt=""/> Kanana
+
+카나나의 웹 화면을 만들었습니다. AI와 대화하는 웹 메신저, 앱 안에 들어가는 웹뷰, 티저 페이지, AI 파이프라인 운영용 백오피스를 개발했습니다.
+
+Built the AI web messenger, in-app webviews, teaser page and the back-office for the AI pipeline.
+
+</td>
+</tr>
+<tr>
+<td width="72" align="center" valign="top"><img src="./assets/logos/kakaobrain.png" width="56" height="56" alt="Kakao Brain"/></td>
+<td valign="top">
+
+**Kakao Brain** &nbsp;·&nbsp; <img src="./assets/logos/karlo-mark.png" width="16" height="16" alt=""/> Karlo
+
+이미지 생성 모델 Karlo를 써 볼 수 있는 웹서비스를 앞단부터 뒷단까지 만들고 운영했습니다. 모델을 다른 서비스에 붙여 보는 PoC도 여러 번 했고, 메신저에서 그림을 그려 주는 챗봇도 만들었습니다.
+
+Built and ran the MVP web service for the Karlo image model, plus several PoCs including a messenger chatbot.
+
+</td>
+</tr>
+<tr>
+<td width="72" align="center" valign="top"><img src="./assets/logos/vatech.png" width="56" height="56" alt="Vatech"/></td>
+<td valign="top">
+
+**Vatech** &nbsp;·&nbsp; Clever
+
+치과용 클라우드 SaaS를 만들었습니다. 예약, 전자서명, 환경설정 같은 핵심 화면을 React와 Apollo GraphQL로 짰고, 5개 언어와 아랍어 RTL 화면을 지원했습니다. 나라마다 다른 전자서명 서비스는 모듈만 바꿔 끼우면 되도록 설계해서 베트남, 러시아, 이집트에 출시했습니다.
+
+Built the frontend of a dental cloud SaaS. React Hooks, Apollo GraphQL, 5-language i18n with RTL and swappable e-signature modules for launches in Vietnam, Russia and Egypt.
+
+</td>
+</tr>
+<tr>
+<td width="72" align="center" valign="top"><img src="./assets/logos/dotconnect.png" width="56" height="56" alt="DotConnect"/></td>
+<td valign="top">
+
+**DotConnect** &nbsp;·&nbsp; <img src="./assets/logos/ciao-mark.png" width="50" height="16" alt="Ciao"/> &nbsp;·&nbsp; <img src="./assets/logos/vanta-mark.png" width="10" height="16" alt=""/> Vanta Network
+
+업무용 메신저 Ciao의 웹 클라이언트를 만들었습니다. 음성·영상 통화와 화면 공유는 WebRTC와 SIP로 붙였습니다. 블록체인 프로젝트 Vanta Network에서는 익스플로러와 토큰 스왑 화면을 Vue로 만들고, 백서의 P2P 네트워크 챕터도 같이 썼습니다.
+
+Ciao messenger web client with WebRTC and SIP, and the Vanta Network explorer and token swap.
+
+</td>
+</tr>
+<tr>
+<td width="72" align="center" valign="top"><img src="./assets/logos/atto.png" width="56" height="56" alt="Atto Research"/></td>
+<td valign="top">
+
+**Atto Research** &nbsp;·&nbsp; SDN / NFV
+
+SDN 컨트롤러 웹 콘솔(Fabric 1.0, Athene 2.0)과 KISTI 연구망 KREONET-S 콘솔을 AngularJS로 만들었습니다.
+
+SDN controller consoles and the KISTI KREONET-S research network console in AngularJS.
+
+</td>
+</tr>
+<tr>
+<td width="72" align="center" valign="top"><img src="./assets/logos/hitron.png" width="56" height="56" alt="Hitron Systems"/></td>
+<td valign="top">
+
+**Hitron Systems** &nbsp;·&nbsp; IP CCTV
+
+IP 카메라 펌웨어를 C로 짜고, 카메라 웹 관리자 화면도 만들었습니다. Genetec 같은 외부 영상 관리 솔루션과 연동하는 일도 했습니다.
+
+Embedded C firmware and web admin console for IP cameras, with Genetec integration.
+
+</td>
+</tr>
+<tr>
+<td width="72" align="center" valign="top"><img src="./assets/logos/hanyang.png" width="56" height="56" alt="Hanyang University"/></td>
+<td valign="top">
+
+**Hanyang University** &nbsp;·&nbsp; 석사 / M.S.
+
+</td>
+</tr>
+</table>
+
+## Open Source
+
+**[elastic-timetable](https://github.com/blueheart0/elastic-timetable)** &nbsp;·&nbsp; React용 타임테이블 컴포넌트 / Timetable component for React<br/>
+[Demo](https://blueheart0.github.io/elastic-timetable/) · [Docs](https://blueheart0.github.io/elastic-timetable/docs/api/) · [Storybook](https://blueheart0.github.io/elastic-timetable/storybook/)
+
+## Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vue,angular,ts,nextjs,svelte,redux,graphql,apollo,materialui,nodejs,nestjs,firebase,gcp,vite,webpack,git,c&perline=18" alt="Stack" height="40"/>
+</p>
