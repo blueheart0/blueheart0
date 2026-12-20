@@ -7,6 +7,7 @@
   <a href="https://www.linkedin.com/in/blueheart/"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=flat-square" alt="LinkedIn"/></a>
   <a href="https://github.com/blueheart0/elastic-timetable"><img src="https://img.shields.io/badge/elastic--timetable-0f172a?style=flat-square&logo=github&logoColor=white" alt="elastic-timetable"/></a>
   <a href="https://github.com/blueheart0/date-time-picker"><img src="https://img.shields.io/badge/date--time--picker-0f172a?style=flat-square&logo=github&logoColor=white" alt="date-time-picker"/></a>
+  <a href="https://github.com/blueheart0/color-picker"><img src="https://img.shields.io/badge/color--picker-0f172a?style=flat-square&logo=github&logoColor=white" alt="color-picker"/></a>
   <a href="https://www.npmjs.com/~blueheart0"><img src="https://img.shields.io/badge/npm-0f172a?style=flat-square&logo=npm&logoColor=white" alt="npm"/></a>
 </p>
 
@@ -114,6 +115,9 @@ Embedded C firmware and web admin console for IP cameras, with Genetec integrati
 
 **[date-time-picker](https://github.com/blueheart0/date-time-picker)** &nbsp;·&nbsp; shadcn/ui 기반 React 날짜·시간 선택 컴포넌트 / Accessible date & time picker component for React<br/>
 [Demo](https://blueheart0.github.io/date-time-picker/) · [Docs](https://blueheart0.github.io/date-time-picker/docs/api/) · [Storybook](https://blueheart0.github.io/date-time-picker/storybook/) · [npm](https://www.npmjs.com/package/@blueheart0/date-time-picker)
+
+**[color-picker](https://github.com/blueheart0/color-picker)** &nbsp;·&nbsp; shadcn/ui 기반 React·Vue·Svelte 컬러 피커 툴킷 / Accessible color picker toolkit for React, Vue & Svelte<br/>
+[Demo](https://blueheart0.github.io/color-picker/) · [Docs](https://github.com/blueheart0/color-picker/blob/main/docs/api.md) · [Storybook](https://blueheart0.github.io/color-picker/storybook/react/) · [npm](https://www.npmjs.com/package/@blueheart0/color-picker-react)
 
 ## Stack
 
