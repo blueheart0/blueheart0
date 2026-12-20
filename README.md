@@ -6,7 +6,8 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/blueheart/"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=flat-square" alt="LinkedIn"/></a>
   <a href="https://github.com/blueheart0/elastic-timetable"><img src="https://img.shields.io/badge/elastic--timetable-0f172a?style=flat-square&logo=github&logoColor=white" alt="elastic-timetable"/></a>
-  <a href="https://www.npmjs.com/package/@blueheart0/elastic-timetable-react"><img src="https://img.shields.io/badge/npm-0f172a?style=flat-square&logo=npm&logoColor=white" alt="npm"/></a>
+  <a href="https://github.com/blueheart0/date-time-picker"><img src="https://img.shields.io/badge/date--time--picker-0f172a?style=flat-square&logo=github&logoColor=white" alt="date-time-picker"/></a>
+  <a href="https://www.npmjs.com/~blueheart0"><img src="https://img.shields.io/badge/npm-0f172a?style=flat-square&logo=npm&logoColor=white" alt="npm"/></a>
 </p>
 
 웹 프론트엔드를 만듭니다. 고객이 쓰는 서비스, 운영자가 쓰는 백오피스, 앱 안의 웹뷰, AI 채팅 화면까지 만들어 봤습니다. 시작은 CCTV 펌웨어였고, 그 뒤로 네트워크 콘솔, 메신저, 블록체인, 치과 SaaS, 생성형 AI 서비스를 거쳐 왔습니다.
@@ -108,8 +109,11 @@ Embedded C firmware and web admin console for IP cameras, with Genetec integrati
 
 ## Open Source
 
-**[elastic-timetable](https://github.com/blueheart0/elastic-timetable)** &nbsp;·&nbsp; React용 타임테이블 컴포넌트 / Timetable component for React<br/>
-[Demo](https://blueheart0.github.io/elastic-timetable/) · [Docs](https://blueheart0.github.io/elastic-timetable/docs/api/) · [Storybook](https://blueheart0.github.io/elastic-timetable/storybook/)
+**[elastic-timetable](https://github.com/blueheart0/elastic-timetable)** &nbsp;·&nbsp; React·Vue·Svelte용 타임테이블 컴포넌트 / Timetable component for React, Vue & Svelte<br/>
+[Demo](https://blueheart0.github.io/elastic-timetable/) · [Docs](https://blueheart0.github.io/elastic-timetable/docs/api/) · [Storybook](https://blueheart0.github.io/elastic-timetable/storybook/) · [npm](https://www.npmjs.com/package/@blueheart0/elastic-timetable-react)
+
+**[date-time-picker](https://github.com/blueheart0/date-time-picker)** &nbsp;·&nbsp; shadcn/ui 기반 React 날짜·시간 선택 컴포넌트 / Accessible date & time picker component for React<br/>
+[Demo](https://blueheart0.github.io/date-time-picker/) · [Docs](https://blueheart0.github.io/date-time-picker/docs/api/) · [Storybook](https://blueheart0.github.io/date-time-picker/storybook/) · [npm](https://www.npmjs.com/package/@blueheart0/date-time-picker)
 
 ## Stack
 
