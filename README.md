@@ -8,7 +8,7 @@
   <a href="https://github.com/blueheart0/elastic-timetable"><img src="https://img.shields.io/badge/elastic--timetable-0f172a?style=flat-square&logo=github&logoColor=white" alt="elastic-timetable"/></a>
   <a href="https://github.com/blueheart0/date-time-picker"><img src="https://img.shields.io/badge/date--time--picker-0f172a?style=flat-square&logo=github&logoColor=white" alt="date-time-picker"/></a>
   <a href="https://github.com/blueheart0/color-picker"><img src="https://img.shields.io/badge/color--picker-0f172a?style=flat-square&logo=github&logoColor=white" alt="color-picker"/></a>
-  <a href="https://github.com/blueheart0/svelte-masonry"><img src="https://img.shields.io/badge/svelte--masonry-0f172a?style=flat-square&logo=github&logoColor=white" alt="svelte-masonry"/></a>
+  <a href="https://github.com/BlueHeartsWorkShop/svelte-masonry"><img src="https://img.shields.io/badge/svelte--masonry-0f172a?style=flat-square&logo=github&logoColor=white" alt="svelte-masonry"/></a>
   <a href="https://github.com/blueheart0/vault-mem"><img src="https://img.shields.io/badge/vault--mem-0f172a?style=flat-square&logo=github&logoColor=white" alt="vault-mem"/></a>
   <a href="https://www.npmjs.com/~blueheart0"><img src="https://img.shields.io/badge/npm-0f172a?style=flat-square&logo=npm&logoColor=white" alt="npm"/></a>
 </p>
@@ -121,8 +121,8 @@ Embedded C firmware and web admin console for IP cameras, with Genetec integrati
 **[color-picker](https://github.com/blueheart0/color-picker)** &nbsp;·&nbsp; 프레임워크 무관 코어 + React·Vue 3·Svelte 컬러 피커 툴킷 (OKLCH·WCAG·EyeDropper·RTL) / shadcn-style color picker toolkit with framework-agnostic core for React, Vue 3 & Svelte<br/>
 [Demo](https://blueheart0.github.io/color-picker/) · [Docs](https://github.com/blueheart0/color-picker/blob/main/docs/api.md) · [Storybook](https://blueheart0.github.io/color-picker/storybook/react/) · [npm](https://www.npmjs.com/package/@blueheart0/color-picker-react)
 
-**[svelte-masonry](https://github.com/blueheart0/svelte-masonry)** &nbsp;·&nbsp; 스크롤 위치 보존·네이티브 CSS 점진적 향상·프레임워크 무관 코어를 갖춘 Svelte 5 반응형 메이슨리 / Responsive masonry for Svelte 5 with scroll preservation, native CSS enhancement & framework-agnostic core<br/>
-[Demo](https://blueheart0.github.io/svelte-masonry/) · [Docs](https://blueheart0.github.io/svelte-masonry/docs/api/) · [Storybook](https://blueheart0.github.io/svelte-masonry/storybook/)
+**[svelte-masonry](https://github.com/BlueHeartsWorkShop/svelte-masonry)** &nbsp;·&nbsp; 스크롤 위치 보존·네이티브 CSS 점진적 향상·DOM 가상화·프레임워크 무관 코어를 갖춘 Svelte 5 반응형 메이슨리 / Responsive masonry for Svelte 5 with DOM virtualization, scroll preservation, native CSS enhancement & framework-agnostic core<br/>
+[Demo](https://blueheartsworkshop.github.io/svelte-masonry/) · [Docs](https://blueheartsworkshop.github.io/svelte-masonry/docs/api/) · [Storybook](https://blueheartsworkshop.github.io/svelte-masonry/storybook/)
 
 **[vault-mem](https://github.com/blueheart0/vault-mem)** &nbsp;·&nbsp; 로컬 우선 LLM 위키·하이브리드 메모리 라이브러리 (Markdown + SQLite FTS5/Vector + MCP) / Local-first LLM wiki & hybrid memory library (Markdown vault + SQLite FTS5/vector + MCP + Monitor)<br/>
 [npm](https://www.npmjs.com/package/@blueheart0/vault-mem) · [Monitor](https://www.npmjs.com/package/@blueheart0/vault-mem-monitor)
