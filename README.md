@@ -122,7 +122,7 @@ Embedded C firmware and web admin console for IP cameras, with Genetec integrati
 [Demo](https://blueheart0.github.io/color-picker/) · [Docs](https://github.com/blueheart0/color-picker/blob/main/docs/api.md) · [Storybook](https://blueheart0.github.io/color-picker/storybook/react/) · [npm](https://www.npmjs.com/package/@blueheart0/color-picker-react)
 
 **[svelte-masonry](https://github.com/blueheart0/svelte-masonry)** &nbsp;·&nbsp; 스크롤 위치 보존·네이티브 CSS 점진적 향상·프레임워크 무관 코어를 갖춘 Svelte 5 반응형 메이슨리 / Responsive masonry for Svelte 5 with scroll preservation, native CSS enhancement & framework-agnostic core<br/>
-[Demo](https://blueheart0.github.io/svelte-masonry/) · [Docs](https://github.com/blueheart0/svelte-masonry/blob/main/docs/api.md) · [Storybook](https://blueheart0.github.io/svelte-masonry/storybook/)
+[Demo](https://blueheart0.github.io/svelte-masonry/) · [Docs](https://blueheart0.github.io/svelte-masonry/docs/api/) · [Storybook](https://blueheart0.github.io/svelte-masonry/storybook/)
 
 **[vault-mem](https://github.com/blueheart0/vault-mem)** &nbsp;·&nbsp; 로컬 우선 LLM 위키·하이브리드 메모리 라이브러리 (Markdown + SQLite FTS5/Vector + MCP) / Local-first LLM wiki & hybrid memory library (Markdown vault + SQLite FTS5/vector + MCP + Monitor)<br/>
 [npm](https://www.npmjs.com/package/@blueheart0/vault-mem) · [Monitor](https://www.npmjs.com/package/@blueheart0/vault-mem-monitor)
