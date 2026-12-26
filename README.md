@@ -5,11 +5,13 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/blueheart/"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=flat-square" alt="LinkedIn"/></a>
-  <a href="https://github.com/blueheart0/elastic-timetable"><img src="https://img.shields.io/badge/elastic--timetable-0f172a?style=flat-square&logo=github&logoColor=white" alt="elastic-timetable"/></a>
-  <a href="https://github.com/blueheart0/date-time-picker"><img src="https://img.shields.io/badge/date--time--picker-0f172a?style=flat-square&logo=github&logoColor=white" alt="date-time-picker"/></a>
-  <a href="https://github.com/blueheart0/color-picker"><img src="https://img.shields.io/badge/color--picker-0f172a?style=flat-square&logo=github&logoColor=white" alt="color-picker"/></a>
+  <a href="https://blueheartsworkshop.github.io"><img src="https://img.shields.io/badge/BlueHeartsWorkShop-0284c7?style=flat-square&logo=github&logoColor=white" alt="BlueHeartsWorkShop"/></a>
+  <a href="https://github.com/BlueHeartsWorkShop/konva-editable-text"><img src="https://img.shields.io/badge/konva--editable--text-0f172a?style=flat-square&logo=github&logoColor=white" alt="konva-editable-text"/></a>
+  <a href="https://github.com/BlueHeartsWorkShop/elastic-timetable"><img src="https://img.shields.io/badge/elastic--timetable-0f172a?style=flat-square&logo=github&logoColor=white" alt="elastic-timetable"/></a>
+  <a href="https://github.com/BlueHeartsWorkShop/date-time-picker"><img src="https://img.shields.io/badge/date--time--picker-0f172a?style=flat-square&logo=github&logoColor=white" alt="date-time-picker"/></a>
+  <a href="https://github.com/BlueHeartsWorkShop/color-picker"><img src="https://img.shields.io/badge/color--picker-0f172a?style=flat-square&logo=github&logoColor=white" alt="color-picker"/></a>
   <a href="https://github.com/BlueHeartsWorkShop/svelte-masonry"><img src="https://img.shields.io/badge/svelte--masonry-0f172a?style=flat-square&logo=github&logoColor=white" alt="svelte-masonry"/></a>
-  <a href="https://github.com/blueheart0/vault-mem"><img src="https://img.shields.io/badge/vault--mem-0f172a?style=flat-square&logo=github&logoColor=white" alt="vault-mem"/></a>
+  <a href="https://github.com/BlueHeartsWorkShop/vault-mem"><img src="https://img.shields.io/badge/vault--mem-0f172a?style=flat-square&logo=github&logoColor=white" alt="vault-mem"/></a>
   <a href="https://www.npmjs.com/~blueheart0"><img src="https://img.shields.io/badge/npm-0f172a?style=flat-square&logo=npm&logoColor=white" alt="npm"/></a>
 </p>
 
@@ -110,21 +112,24 @@ Embedded C firmware and web admin console for IP cameras, with Genetec integrati
 </tr>
 </table>
 
-## Open Source
+## Open Source ([BlueHearts WorkShop](https://github.com/BlueHeartsWorkShop))
 
-**[elastic-timetable](https://github.com/blueheart0/elastic-timetable)** &nbsp;·&nbsp; 겹치는 예약을 찌그러뜨리지 않고 탄력적으로 쌓는 React·Vue 3·Svelte 5·Web Components 타임테이블 / Elastic-row timetable component for React, Vue 3, Svelte 5 & Web Components<br/>
-[Demo](https://blueheart0.github.io/elastic-timetable/) · [Docs](https://blueheart0.github.io/elastic-timetable/docs/api/) · [Storybook](https://blueheart0.github.io/elastic-timetable/storybook/) · [npm](https://www.npmjs.com/package/@blueheart0/elastic-timetable-react)
+**[konva-editable-text](https://github.com/BlueHeartsWorkShop/konva-editable-text)** &nbsp;·&nbsp; IME 대응 인라인 에디터·네이티브 Pointer Events 터치 제스처·실행 취소/다시 실행을 지원하는 Konva 텍스트 편집 라이브러리 / Editable Konva text with an IME-aware inline editor, native Pointer Events touch gestures & undo/redo<br/>
+[Demo](https://blueheartsworkshop.github.io/konva-editable-text/) · [npm](https://www.npmjs.com/package/konva-editable-text)
 
-**[date-time-picker](https://github.com/blueheart0/date-time-picker)** &nbsp;·&nbsp; shadcn/ui · Tailwind CSS v4 · Radix UI 기반 React 날짜·시간 선택 컴포넌트 / Accessible date & time picker for React (shadcn/ui, Tailwind CSS v4, Radix UI)<br/>
-[Demo](https://blueheart0.github.io/date-time-picker/) · [Docs](https://blueheart0.github.io/date-time-picker/docs/api/) · [Storybook](https://blueheart0.github.io/date-time-picker/storybook/) · [npm](https://www.npmjs.com/package/@blueheart0/date-time-picker)
+**[elastic-timetable](https://github.com/BlueHeartsWorkShop/elastic-timetable)** &nbsp;·&nbsp; 겹치는 예약을 찌그러뜨리지 않고 탄력적으로 쌓는 React·Vue 3·Svelte 5·Web Components 타임테이블 / Elastic-row timetable component for React, Vue 3, Svelte 5 & Web Components<br/>
+[Demo](https://blueheartsworkshop.github.io/elastic-timetable/) · [Docs](https://blueheartsworkshop.github.io/elastic-timetable/docs/api/) · [Storybook](https://blueheartsworkshop.github.io/elastic-timetable/storybook/) · [npm](https://www.npmjs.com/package/@blueheart0/elastic-timetable-react)
 
-**[color-picker](https://github.com/blueheart0/color-picker)** &nbsp;·&nbsp; 프레임워크 무관 코어 + React·Vue 3·Svelte 컬러 피커 툴킷 (OKLCH·WCAG·EyeDropper·RTL) / shadcn-style color picker toolkit with framework-agnostic core for React, Vue 3 & Svelte<br/>
-[Demo](https://blueheart0.github.io/color-picker/) · [Docs](https://github.com/blueheart0/color-picker/blob/main/docs/api.md) · [Storybook](https://blueheart0.github.io/color-picker/storybook/react/) · [npm](https://www.npmjs.com/package/@blueheart0/color-picker-react)
+**[date-time-picker](https://github.com/BlueHeartsWorkShop/date-time-picker)** &nbsp;·&nbsp; shadcn/ui · Tailwind CSS v4 · Radix UI 기반 React 날짜·시간 선택 컴포넌트 / Accessible date & time picker for React (shadcn/ui, Tailwind CSS v4, Radix UI)<br/>
+[Demo](https://blueheartsworkshop.github.io/date-time-picker/) · [Docs](https://blueheartsworkshop.github.io/date-time-picker/docs/api/) · [Storybook](https://blueheartsworkshop.github.io/date-time-picker/storybook/) · [npm](https://www.npmjs.com/package/@blueheart0/date-time-picker)
+
+**[color-picker](https://github.com/BlueHeartsWorkShop/color-picker)** &nbsp;·&nbsp; 프레임워크 무관 코어 + React·Vue 3·Svelte 컬러 피커 툴킷 (OKLCH·WCAG·EyeDropper·RTL) / shadcn-style color picker toolkit with framework-agnostic core for React, Vue 3 & Svelte<br/>
+[Demo](https://blueheartsworkshop.github.io/color-picker/) · [Docs](https://github.com/BlueHeartsWorkShop/color-picker/blob/main/docs/api.md) · [Storybook](https://blueheartsworkshop.github.io/color-picker/storybook/react/) · [npm](https://www.npmjs.com/package/@blueheart0/color-picker-react)
 
 **[svelte-masonry](https://github.com/BlueHeartsWorkShop/svelte-masonry)** &nbsp;·&nbsp; 스크롤 위치 보존·네이티브 CSS 점진적 향상·DOM 가상화·프레임워크 무관 코어를 갖춘 Svelte 5 반응형 메이슨리 / Responsive masonry for Svelte 5 with DOM virtualization, scroll preservation, native CSS enhancement & framework-agnostic core<br/>
 [Demo](https://blueheartsworkshop.github.io/svelte-masonry/) · [Docs](https://blueheartsworkshop.github.io/svelte-masonry/docs/api/) · [Storybook](https://blueheartsworkshop.github.io/svelte-masonry/storybook/)
 
-**[vault-mem](https://github.com/blueheart0/vault-mem)** &nbsp;·&nbsp; 로컬 우선 LLM 위키·하이브리드 메모리 라이브러리 (Markdown + SQLite FTS5/Vector + MCP) / Local-first LLM wiki & hybrid memory library (Markdown vault + SQLite FTS5/vector + MCP + Monitor)<br/>
+**[vault-mem](https://github.com/BlueHeartsWorkShop/vault-mem)** &nbsp;·&nbsp; 로컬 우선 LLM 위키·하이브리드 메모리 라이브러리 (Markdown + SQLite FTS5/Vector + MCP) / Local-first LLM wiki & hybrid memory library (Markdown vault + SQLite FTS5/vector + MCP + Monitor)<br/>
 [npm](https://www.npmjs.com/package/@blueheart0/vault-mem) · [Monitor](https://www.npmjs.com/package/@blueheart0/vault-mem-monitor)
 
 ## Stack
