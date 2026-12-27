@@ -12,7 +12,8 @@
   <a href="https://github.com/BlueHeartsWorkShop/color-picker"><img src="https://img.shields.io/badge/color--picker-0f172a?style=flat-square&logo=github&logoColor=white" alt="color-picker"/></a>
   <a href="https://github.com/BlueHeartsWorkShop/masonry"><img src="https://img.shields.io/badge/masonry-0f172a?style=flat-square&logo=github&logoColor=white" alt="masonry"/></a>
   <a href="https://github.com/BlueHeartsWorkShop/vault-mem"><img src="https://img.shields.io/badge/vault--mem-0f172a?style=flat-square&logo=github&logoColor=white" alt="vault-mem"/></a>
-  <a href="https://www.npmjs.com/~blueheart0"><img src="https://img.shields.io/badge/npm-0f172a?style=flat-square&logo=npm&logoColor=white" alt="npm"/></a>
+  <a href="https://github.com/BlueHeartsWorkShop/typed-firestore-odm"><img src="https://img.shields.io/badge/typed--firestore--odm-0f172a?style=flat-square&logo=github&logoColor=white" alt="typed-firestore-odm"/></a>
+  <a href="https://www.npmjs.com/org/blueheartsworkshop"><img src="https://img.shields.io/badge/npm-%40blueheartsworkshop-0f172a?style=flat-square&logo=npm&logoColor=white" alt="npm"/></a>
 </p>
 
 웹 프론트엔드를 만듭니다. 고객이 쓰는 서비스, 운영자가 쓰는 백오피스, 앱 안의 웹뷰, AI 채팅 화면까지 만들어 봤습니다. 시작은 CCTV 펌웨어였고, 그 뒤로 네트워크 콘솔, 메신저, 블록체인, 치과 SaaS, 생성형 AI 서비스를 거쳐 왔습니다.
@@ -114,23 +115,28 @@ Embedded C firmware and web admin console for IP cameras, with Genetec integrati
 
 ## Open Source ([BlueHearts WorkShop](https://github.com/BlueHeartsWorkShop))
 
-**[konva-editable-text](https://github.com/BlueHeartsWorkShop/konva-editable-text)** &nbsp;·&nbsp; IME 대응 인라인 에디터·네이티브 Pointer Events 터치 제스처·실행 취소/다시 실행을 지원하는 Konva 텍스트 편집 라이브러리 / Editable Konva text with an IME-aware inline editor, native Pointer Events touch gestures & undo/redo<br/>
-[Demo](https://blueheartsworkshop.github.io/konva-editable-text/) · [npm](https://www.npmjs.com/package/konva-editable-text)
+**[elastic-timetable](https://github.com/BlueHeartsWorkShop/elastic-timetable)** &nbsp;·&nbsp; 겹치는 예약을 찌그러뜨리지 않고 탄력적으로 쌓는 React·Vue 3·Svelte 5·Web Components 타임테이블 · 캘린더 / Elastic-row multi-view timetable & calendar for React, Vue 3, Svelte 5 & Web Components<br/>
+[Demo](https://blueheartsworkshop.github.io/elastic-timetable/) · [Docs](https://blueheartsworkshop.github.io/elastic-timetable/docs/api/) · [Storybook](https://blueheartsworkshop.github.io/elastic-timetable/storybook/) · [npm](https://www.npmjs.com/package/@blueheartsworkshop/elastic-timetable-react) · [Note](https://blueheartsworkshop.github.io/notes/elastic-timetable-layout.html)
 
-**[elastic-timetable](https://github.com/BlueHeartsWorkShop/elastic-timetable)** &nbsp;·&nbsp; 겹치는 예약을 찌그러뜨리지 않고 탄력적으로 쌓는 React·Vue 3·Svelte 5·Web Components 타임테이블 / Elastic-row timetable component for React, Vue 3, Svelte 5 & Web Components<br/>
-[Demo](https://blueheartsworkshop.github.io/elastic-timetable/) · [Docs](https://blueheartsworkshop.github.io/elastic-timetable/docs/api/) · [Storybook](https://blueheartsworkshop.github.io/elastic-timetable/storybook/) · [npm](https://www.npmjs.com/package/@blueheart0/elastic-timetable-react)
+**[date-time-picker](https://github.com/BlueHeartsWorkShop/date-time-picker)** &nbsp;·&nbsp; 15종 달력 · RTL · 타임존을 지원하는 React·Vue·Svelte·Web Components 날짜·시간 선택기 (shadcn/ui, Tailwind CSS v4, Radix UI) / Accessible date & time picker for React, Vue, Svelte & Web Components with 15 calendars, RTL & time zones<br/>
+[Demo](https://blueheartsworkshop.github.io/date-time-picker/) · [Docs](https://blueheartsworkshop.github.io/date-time-picker/docs/api/) · [Storybook](https://blueheartsworkshop.github.io/date-time-picker/storybook/) · [npm](https://www.npmjs.com/package/@blueheartsworkshop/date-time-picker) · [Note](https://blueheartsworkshop.github.io/notes/date-time-picker-calendars.html)
 
-**[date-time-picker](https://github.com/BlueHeartsWorkShop/date-time-picker)** &nbsp;·&nbsp; shadcn/ui · Tailwind CSS v4 · Radix UI 기반 React 날짜·시간 선택 컴포넌트 / Accessible date & time picker for React (shadcn/ui, Tailwind CSS v4, Radix UI)<br/>
-[Demo](https://blueheartsworkshop.github.io/date-time-picker/) · [Docs](https://blueheartsworkshop.github.io/date-time-picker/docs/api/) · [Storybook](https://blueheartsworkshop.github.io/date-time-picker/storybook/) · [npm](https://www.npmjs.com/package/@blueheart0/date-time-picker)
+**[color-picker](https://github.com/BlueHeartsWorkShop/color-picker)** &nbsp;·&nbsp; 프레임워크 무관 코어 + React·Vue 3·Svelte·Web Components 컬러 피커 툴킷 (OKLCH·Display P3·APCA/WCAG·EyeDropper·RTL) / shadcn-style color picker toolkit for React, Vue 3, Svelte & Web Components<br/>
+[Demo](https://blueheartsworkshop.github.io/color-picker/) · [Docs](https://github.com/BlueHeartsWorkShop/color-picker/blob/main/docs/api.md) · [Storybook](https://blueheartsworkshop.github.io/color-picker/storybook/react/) · [npm](https://www.npmjs.com/package/@blueheartsworkshop/color-picker-react) · [Note](https://blueheartsworkshop.github.io/notes/color-picker-oklch.html)
 
-**[color-picker](https://github.com/BlueHeartsWorkShop/color-picker)** &nbsp;·&nbsp; 프레임워크 무관 코어 + React·Vue 3·Svelte 컬러 피커 툴킷 (OKLCH·WCAG·EyeDropper·RTL) / shadcn-style color picker toolkit with framework-agnostic core for React, Vue 3 & Svelte<br/>
-[Demo](https://blueheartsworkshop.github.io/color-picker/) · [Docs](https://github.com/BlueHeartsWorkShop/color-picker/blob/main/docs/api.md) · [Storybook](https://blueheartsworkshop.github.io/color-picker/storybook/react/) · [npm](https://www.npmjs.com/package/@blueheart0/color-picker-react)
+**[masonry](https://github.com/BlueHeartsWorkShop/masonry)** &nbsp;·&nbsp; 스크롤 위치 보존 · 네이티브 CSS Grid Lanes · DOM 가상화를 갖춘 React·Vue 3·Svelte 5·Web Components 반응형 메이슨리 / Responsive multi-framework masonry with scroll preservation, native CSS Grid Lanes & DOM virtualization<br/>
+[Demo](https://blueheartsworkshop.github.io/masonry/) · [Docs](https://blueheartsworkshop.github.io/masonry/docs/api/) · [Storybook](https://blueheartsworkshop.github.io/masonry/storybook/) · [npm](https://www.npmjs.com/package/@blueheartsworkshop/masonry) · [Note](https://blueheartsworkshop.github.io/notes/masonry-layout-engine.html)
 
-**[masonry](https://github.com/BlueHeartsWorkShop/masonry)** &nbsp;·&nbsp; 스크롤 위치 보존·네이티브 CSS 점진적 향상·DOM 가상화를 갖춘 프레임워크 무관 코어 + React·Vue 3·Svelte 5·Web Components 반응형 메이슨리 / Responsive masonry with framework-agnostic core for React, Vue 3, Svelte 5 & Web Components (DOM virtualization, scroll preservation & native CSS enhancement)<br/>
-[Demo](https://blueheartsworkshop.github.io/masonry/) · [Docs](https://blueheartsworkshop.github.io/masonry/docs/api/) · [Storybook](https://blueheartsworkshop.github.io/masonry/storybook/) · [npm](https://www.npmjs.com/package/@blueheartsworkshop/masonry)
+**[konva-editable-text](https://github.com/BlueHeartsWorkShop/konva-editable-text)** &nbsp;·&nbsp; 한글/CJK IME 대응 인라인 에디터 · 네이티브 Pointer Events 터치 제스처 · Undo/Redo를 지원하는 Konva 텍스트 편집 라이브러리 / Editable Konva text with an IME-aware inline editor, native Pointer Events touch gestures & undo/redo<br/>
+[Demo](https://blueheartsworkshop.github.io/konva-editable-text/) · [npm](https://www.npmjs.com/package/konva-editable-text) · [Note](https://blueheartsworkshop.github.io/notes/konva-editable-text-ime.html)
 
-**[vault-mem](https://github.com/BlueHeartsWorkShop/vault-mem)** &nbsp;·&nbsp; 로컬 우선 LLM 위키·하이브리드 메모리 라이브러리 (Markdown + SQLite FTS5/Vector + MCP) / Local-first LLM wiki & hybrid memory library (Markdown vault + SQLite FTS5/vector + MCP + Monitor)<br/>
-[npm](https://www.npmjs.com/package/@blueheart0/vault-mem) · [Monitor](https://www.npmjs.com/package/@blueheart0/vault-mem-monitor)
+**[vault-mem](https://github.com/BlueHeartsWorkShop/vault-mem)** &nbsp;·&nbsp; 로컬 우선 LLM 위키 · 하이브리드 메모리 라이브러리 (Markdown + SQLite FTS5/Vector + MCP + Monitor) / Local-first LLM wiki & hybrid memory library<br/>
+[npm](https://www.npmjs.com/package/@blueheartsworkshop/vault-mem) · [Monitor](https://www.npmjs.com/package/@blueheartsworkshop/vault-mem-monitor) · [Note](https://blueheartsworkshop.github.io/notes/vault-mem-local-first.html)
+
+**[typed-firestore-odm](https://github.com/BlueHeartsWorkShop/typed-firestore-odm)** &nbsp;·&nbsp; Standard Schema v1(Zod·Valibot·ArkType) 검증과 Admin·Web·Memory 어댑터를 제공하는 타입 안전 Firestore ODM / Type-safe Firestore ODM for TypeScript with Standard Schema v1, cursor pagination & Admin/Web/Memory adapters<br/>
+[Docs](https://blueheartsworkshop.github.io/typed-firestore-odm/) · [Note](https://blueheartsworkshop.github.io/notes/typed-firestore-odm.html)
+
+👉 **[Engineering Notes (7 published)](https://blueheartsworkshop.github.io/#notes)**
 
 ## Stack
 
