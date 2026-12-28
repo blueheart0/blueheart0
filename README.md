@@ -4,8 +4,11 @@
 </picture>
 
 <p align="center">
+  <a href="https://github.com/BlueHeartsWorkShop"><img src="https://img.shields.io/badge/GitHub-BlueHeartsWorkShop-0f172a?style=flat-square&logo=github&logoColor=white" alt="GitHub Org"/></a>
+  <a href="https://blueheartsworkshop.github.io"><img src="https://img.shields.io/badge/Website-BlueHeartsWorkShop-0284c7?style=flat-square&logo=githubpages&logoColor=white" alt="Website"/></a>
   <a href="https://www.linkedin.com/in/blueheart/"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=flat-square" alt="LinkedIn"/></a>
-  <a href="https://blueheartsworkshop.github.io"><img src="https://img.shields.io/badge/BlueHeartsWorkShop-0284c7?style=flat-square&logo=github&logoColor=white" alt="BlueHeartsWorkShop"/></a>
+  <a href="https://velog.io/@k10130219/posts"><img src="https://img.shields.io/badge/Velog-20c997?style=flat-square&logo=velog&logoColor=white" alt="Velog"/></a>
+  <a href="https://dev.to/blueheart0"><img src="https://img.shields.io/badge/DEV.to-0f172a?style=flat-square&logo=devdotto&logoColor=white" alt="DEV.to"/></a>
   <a href="https://github.com/BlueHeartsWorkShop/konva-editable-text"><img src="https://img.shields.io/badge/konva--editable--text-0f172a?style=flat-square&logo=github&logoColor=white" alt="konva-editable-text"/></a>
   <a href="https://github.com/BlueHeartsWorkShop/elastic-timetable"><img src="https://img.shields.io/badge/elastic--timetable-0f172a?style=flat-square&logo=github&logoColor=white" alt="elastic-timetable"/></a>
   <a href="https://github.com/BlueHeartsWorkShop/date-time-picker"><img src="https://img.shields.io/badge/date--time--picker-0f172a?style=flat-square&logo=github&logoColor=white" alt="date-time-picker"/></a>
@@ -13,6 +16,7 @@
   <a href="https://github.com/BlueHeartsWorkShop/masonry"><img src="https://img.shields.io/badge/masonry-0f172a?style=flat-square&logo=github&logoColor=white" alt="masonry"/></a>
   <a href="https://github.com/BlueHeartsWorkShop/vault-mem"><img src="https://img.shields.io/badge/vault--mem-0f172a?style=flat-square&logo=github&logoColor=white" alt="vault-mem"/></a>
   <a href="https://github.com/BlueHeartsWorkShop/typed-firestore-odm"><img src="https://img.shields.io/badge/typed--firestore--odm-0f172a?style=flat-square&logo=github&logoColor=white" alt="typed-firestore-odm"/></a>
+  <a href="https://github.com/BlueHeartsWorkShop/canvas-magic-wand"><img src="https://img.shields.io/badge/canvas--magic--wand-0f172a?style=flat-square&logo=github&logoColor=white" alt="canvas-magic-wand"/></a>
   <a href="https://www.npmjs.com/org/blueheartsworkshop"><img src="https://img.shields.io/badge/npm-%40blueheartsworkshop-0f172a?style=flat-square&logo=npm&logoColor=white" alt="npm"/></a>
   <a href="https://github.com/sponsors/blueheart0"><img src="https://img.shields.io/badge/Sponsor-ea4aaa?style=flat-square&logo=githubsponsors&logoColor=white" alt="Sponsor"/></a>
 </p>
@@ -136,6 +140,8 @@ Embedded C firmware and web admin console for IP cameras, with Genetec integrati
 
 **[typed-firestore-odm](https://github.com/BlueHeartsWorkShop/typed-firestore-odm)** &nbsp;·&nbsp; Standard Schema v1(Zod·Valibot·ArkType) 검증과 Admin·Web·Memory 어댑터를 제공하는 타입 안전 Firestore ODM / Type-safe Firestore ODM for TypeScript with Standard Schema v1, cursor pagination & Admin/Web/Memory adapters<br/>
 [Docs](https://blueheartsworkshop.github.io/typed-firestore-odm/) · [Note](https://blueheartsworkshop.github.io/notes/typed-firestore-odm.html)
+
+**[canvas-magic-wand](https://github.com/BlueHeartsWorkShop/canvas-magic-wand)** &nbsp;·&nbsp; 의존성 없는 순수 Canvas 매직 완드 선택, 윤곽선 추적, 마스크 형태 변환 및 AI 인페인팅·아웃페인팅 마스크 파이프라인 / Zero-dependency pure Canvas Magic Wand selection, contour tracing, mask morphology & AI inpainting/outpainting mask pipeline for TypeScript
 
 👉 **[Engineering Notes (7 published)](https://blueheartsworkshop.github.io/#notes)**
 
