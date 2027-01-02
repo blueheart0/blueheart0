@@ -17,6 +17,10 @@
   <a href="https://github.com/BlueHeartsWorkShop/teeth-graph"><img src="https://img.shields.io/badge/teeth--graph-0f172a?style=flat-square&logo=github&logoColor=white" alt="teeth-graph"/></a>
   <a href="https://github.com/BlueHeartsWorkShop/canvas-magic-wand"><img src="https://img.shields.io/badge/canvas--magic--wand-0f172a?style=flat-square&logo=github&logoColor=white" alt="canvas-magic-wand"/></a>
   <a href="https://github.com/BlueHeartsWorkShop/canvas-viewport-cropper"><img src="https://img.shields.io/badge/canvas--viewport--cropper-0f172a?style=flat-square&logo=github&logoColor=white" alt="canvas-viewport-cropper"/></a>
+  <a href="https://github.com/BlueHeartsWorkShop/canvas-agent-kit"><img src="https://img.shields.io/badge/canvas--agent--kit-0f172a?style=flat-square&logo=github&logoColor=white" alt="canvas-agent-kit"/></a>
+  <a href="https://github.com/BlueHeartsWorkShop/canvas-layer-model"><img src="https://img.shields.io/badge/canvas--layer--model-0f172a?style=flat-square&logo=github&logoColor=white" alt="canvas-layer-model"/></a>
+  <a href="https://github.com/BlueHeartsWorkShop/canvas-mask-brush"><img src="https://img.shields.io/badge/canvas--mask--brush-0f172a?style=flat-square&logo=github&logoColor=white" alt="canvas-mask-brush"/></a>
+  <a href="https://github.com/BlueHeartsWorkShop/canvas-compositor"><img src="https://img.shields.io/badge/canvas--compositor-0f172a?style=flat-square&logo=github&logoColor=white" alt="canvas-compositor"/></a>
   <a href="https://github.com/BlueHeartsWorkShop/editor-command-core"><img src="https://img.shields.io/badge/editor--command--core-0f172a?style=flat-square&logo=github&logoColor=white" alt="editor-command-core"/></a>
   <a href="https://github.com/BlueHeartsWorkShop/react-promise-modal"><img src="https://img.shields.io/badge/react--promise--modal-0f172a?style=flat-square&logo=github&logoColor=white" alt="react-promise-modal"/></a>
   <a href="https://github.com/BlueHeartsWorkShop/typed-firestore-odm"><img src="https://img.shields.io/badge/typed--firestore--odm-0f172a?style=flat-square&logo=github&logoColor=white" alt="typed-firestore-odm"/></a>
@@ -142,16 +146,28 @@ Embedded C firmware and web admin console for IP cameras, with Genetec integrati
 [Demo](https://blueheartsworkshop.github.io/konva-editable-text/) · [npm](https://www.npmjs.com/package/konva-editable-text) · [Note](https://blueheartsworkshop.github.io/notes/konva-editable-text-ime.html)
 
 **[teeth-graph](https://github.com/BlueHeartsWorkShop/teeth-graph)** &nbsp;·&nbsp; FDI·Universal 치아 표기와 2D SVG·3D WebGL을 지원하는 React·Vue 3·Svelte 5·Web Components 치과 차트 / Interactive dental chart supporting FDI/Universal notation, 2D SVG & 3D WebGL<br/>
-[Demo](https://blueheartsworkshop.github.io/teeth-graph/demo/) · [Docs](https://blueheartsworkshop.github.io/teeth-graph/) · [npm](https://www.npmjs.com/package/@blueheartsworkshop/teeth-graph-core) · [Note](https://blueheartsworkshop.github.io/notes/teeth-graph-dental-chart.html)
+[Demo](https://blueheartsworkshop.github.io/teeth-graph/demo/) · [Docs](https://blueheartsworkshop.github.io/teeth-graph/) · [npm](https://www.npmjs.com/package/@blueheartsworkshop/teeth-graph) · [Note](https://blueheartsworkshop.github.io/notes/teeth-graph-dental-chart.html)
 
 **[canvas-magic-wand](https://github.com/BlueHeartsWorkShop/canvas-magic-wand)** &nbsp;·&nbsp; 의존성 없는 순수 Canvas 매직 완드 선택, 윤곽선 추적, 마스크 형태 변환 및 AI 인페인팅·아웃페인팅 마스크 파이프라인 / Zero-dependency pure Canvas Magic Wand selection, contour tracing, mask morphology & AI inpainting/outpainting mask pipeline<br/>
 [Demo](https://blueheartsworkshop.github.io/canvas-magic-wand/) · [npm](https://www.npmjs.com/package/@blueheartsworkshop/canvas-magic-wand) · [Note](https://blueheartsworkshop.github.io/notes/canvas-magic-wand-inpainting.html)
 
 **[canvas-viewport-cropper](https://github.com/BlueHeartsWorkShop/canvas-viewport-cropper)** &nbsp;·&nbsp; 앵커 줌 · 임의 회전 내접 사각형 경계 클램핑을 지원하는 2D 뷰포트 카메라 · 비파괴 크로퍼 / Zero-dependency 2D viewport camera & non-destructive image cropper with anchored zoom and rotated inscribed-rectangle clamping<br/>
-[Demo](https://blueheartsworkshop.github.io/canvas-viewport-cropper/) · [npm](https://www.npmjs.com/package/@blueheartsworkshop/canvas-viewport-cropper) · [Note](https://blueheartsworkshop.github.io/notes/canvas-viewport-cropper-geometry.html)
+[Demo](https://blueheartsworkshop.github.io/canvas-viewport-cropper/) · [npm](https://www.npmjs.com/package/canvas-viewport-cropper) · [Note](https://blueheartsworkshop.github.io/notes/canvas-viewport-cropper-geometry.html)
+
+**[canvas-agent-kit](https://github.com/BlueHeartsWorkShop/canvas-agent-kit)** &nbsp;·&nbsp; 6개의 구조화된 캔버스 편집 Tool과 Pi Agent·Deep Agents 듀얼 어댑터, 오프라인 Local Planner를 제공하는 제로 의존성 AI 에이전트 툴킷 / Zero-dependency canvas AI agent toolkit exposing 6 structured editing tools with Pi Agent &amp; Deep Agents adapters plus an offline local planner<br/>
+[Docs](https://github.com/BlueHeartsWorkShop/canvas-agent-kit/blob/main/docs/api.md) · [npm](https://www.npmjs.com/package/@blueheartsworkshop/canvas-agent-kit)
+
+**[canvas-layer-model](https://github.com/BlueHeartsWorkShop/canvas-layer-model)** &nbsp;·&nbsp; image·mask·text·raster 레이어, 12종 블렌드 모드, React useSyncExternalStore 호환 LayerDocumentStore를 제공하는 불변 캔버스 문서 상태 모델 / Zero-dependency immutable canvas document and layer stack state model with 12 blend modes, JSON validation, and React-ready LayerDocumentStore<br/>
+[Docs](https://github.com/BlueHeartsWorkShop/canvas-layer-model/blob/main/docs/api.md) · [npm](https://www.npmjs.com/package/@blueheartsworkshop/canvas-layer-model)
+
+**[canvas-mask-brush](https://github.com/BlueHeartsWorkShop/canvas-mask-brush)** &nbsp;·&nbsp; @blueheartsworkshop/canvas-magic-wand와 호환되는 제로 의존성 순수 Canvas·Uint8Array 수동 마스크 브러시·지우개 스트로크 및 패치 엔진 / Zero-dependency pure Canvas/Uint8Array manual mask brush and eraser stroke engine with before/after patches, compatible with @blueheartsworkshop/canvas-magic-wand<br/>
+[Docs](https://github.com/BlueHeartsWorkShop/canvas-mask-brush/blob/main/docs/api.md) · [npm](https://www.npmjs.com/package/@blueheartsworkshop/canvas-mask-brush)
+
+**[canvas-compositor](https://github.com/BlueHeartsWorkShop/canvas-compositor)** &nbsp;·&nbsp; HTMLCanvasElement·OffscreenCanvas 다중 레이어(이미지·텍스트·마스크) 합성과 크롭·회전·AI 인페인팅/아웃페인팅 Export 번들 생성 엔진 / Zero-dependency pure Canvas 2D / OffscreenCanvas multi-layer compositor with crop/rotation transforms and AI inpainting/outpainting export bundle builder<br/>
+[Docs](https://github.com/BlueHeartsWorkShop/canvas-compositor/blob/main/docs/api.md) · [npm](https://www.npmjs.com/package/@blueheartsworkshop/canvas-compositor)
 
 **[editor-command-core](https://github.com/BlueHeartsWorkShop/editor-command-core)** &nbsp;·&nbsp; 비동기 커맨드 큐 · 중첩 트랜잭션 롤백 · PDA 도구 스택을 제공하는 헤드리스 에디터 코어 / Headless editor core with async command queue, transactional undo/redo rollback & pushdown-automaton tool stack<br/>
-[Docs](https://blueheartsworkshop.github.io/editor-command-core/) · [npm](https://www.npmjs.com/package/@blueheartsworkshop/editor-command-core) · [Note](https://blueheartsworkshop.github.io/notes/editor-command-core-architecture.html)
+[Docs](https://blueheartsworkshop.github.io/editor-command-core/) · [npm](https://www.npmjs.com/package/editor-command-core) · [Note](https://blueheartsworkshop.github.io/notes/editor-command-core-architecture.html)
 
 **[react-promise-modal](https://github.com/BlueHeartsWorkShop/react-promise-modal)** &nbsp;·&nbsp; 네이티브 `<dialog>` Top Layer 위에서 `await modal.open(...)`으로 다루는 Promise 기반 React 모달 스택 / Promise-based React modal stack built on native `<dialog>` Top Layer without `useState` soup<br/>
 [Demo](https://blueheartsworkshop.github.io/react-promise-modal/) · [npm](https://www.npmjs.com/package/@blueheartsworkshop/react-promise-modal) · [Note](https://blueheartsworkshop.github.io/notes/react-promise-modal-dialog.html)
@@ -160,10 +176,10 @@ Embedded C firmware and web admin console for IP cameras, with Genetec integrati
 [Docs](https://blueheartsworkshop.github.io/typed-firestore-odm/) · [npm](https://www.npmjs.com/package/@blueheartsworkshop/typed-firestore-odm) · [Note](https://blueheartsworkshop.github.io/notes/typed-firestore-odm.html)
 
 **[typed-query-keys](https://github.com/BlueHeartsWorkShop/typed-query-keys)** &nbsp;·&nbsp; 크로스 Realm 정규화와 프리픽스 트리 무효화를 지원하는 TanStack Query 타입 안전 키 빌더 / Type-safe immutable literal-tuple query key builder for TanStack Query with cross-realm canonicalization & prefix-tree invalidation<br/>
-[Docs](https://blueheartsworkshop.github.io/typed-query-keys/) · [npm](https://www.npmjs.com/package/@blueheartsworkshop/typed-query-keys) · [Note](https://blueheartsworkshop.github.io/notes/typed-query-keys-canonicalization.html)
+[Docs](https://blueheartsworkshop.github.io/typed-query-keys/) · [npm](https://www.npmjs.com/package/typed-query-keys) · [Note](https://blueheartsworkshop.github.io/notes/typed-query-keys-canonicalization.html)
 
 **[typed-topic-socket](https://github.com/BlueHeartsWorkShop/typed-topic-socket)** &nbsp;·&nbsp; 참조 카운팅 토픽 멀티플렉싱과 React StrictMode 대응을 갖춘 프레임워크 공용 Typed WebSocket / Framework-agnostic typed WebSocket with ref-counted topic multiplexing, reconnection & React StrictMode resilience<br/>
-[Docs](https://blueheartsworkshop.github.io/typed-topic-socket/) · [npm](https://www.npmjs.com/package/@blueheartsworkshop/typed-topic-socket) · [Note](https://blueheartsworkshop.github.io/notes/typed-topic-socket-refcount.html)
+[Docs](https://blueheartsworkshop.github.io/typed-topic-socket/) · [npm](https://www.npmjs.com/package/typed-topic-socket) · [Note](https://blueheartsworkshop.github.io/notes/typed-topic-socket-refcount.html)
 
 **[vault-mem](https://github.com/BlueHeartsWorkShop/vault-mem)** &nbsp;·&nbsp; 로컬 우선 LLM 위키 · 하이브리드 메모리 라이브러리 (Markdown + SQLite FTS5/Vector + MCP + Monitor) / Local-first LLM wiki & hybrid memory library<br/>
 [Docs](https://blueheartsworkshop.github.io/vault-mem/) · [npm](https://www.npmjs.com/package/@blueheartsworkshop/vault-mem) · [Monitor](https://www.npmjs.com/package/@blueheartsworkshop/vault-mem-monitor) · [Note](https://blueheartsworkshop.github.io/notes/vault-mem-local-first.html)
